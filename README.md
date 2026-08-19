@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rahul Kumar Sahu</h1>
-<h3 align="center">Data Scientist | Machine Learning & Data Analytics Enthusiast</h3>
+<h3 align="center">Data Science & Machine Learning  Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=3500&pause=900&color=00FFF7&center=true&vCenter=true&width=520&lines=Welcome+to+my+GitHub!;I+love+working+with+Data+and+AI.;Always+learning+new+technologies!" />
